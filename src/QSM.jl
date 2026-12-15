@@ -45,6 +45,8 @@ include("bgremove/bgremove.jl")
 export nltv, rts, tikh, tkd, tsvd, tv
 include("inversion/inversion.jl")
 
+export MEDI_L1
+include("inversion/medi.jl")
 
 function __init__()
     @static if FFTW.fftw_provider == "fftw"
